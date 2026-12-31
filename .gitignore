@@ -1,0 +1,21 @@
+# Rust build output
+/target/
+**/*.rs.bk
+
+# Tauri / frontend
+node_modules/
+dist/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Environment / local config
+.env
+.env.local
+
+# Local-only working docs (do not push)
+AGENTS.md
+HANDOFF.md
