@@ -1,5 +1,7 @@
 # RTMX — Real Time Message Exchange (v1.0)
 
+> 繁體中文版（Traditional Chinese translation）：[`PROTOCOL.zh-Hant.md`](PROTOCOL.zh-Hant.md)
+>
 > Normative protocol specification. This document defines the wire format, packet
 > semantics, and protocol behaviour only; implementation guidance is kept in
 > `IMPLEMENTATION.md`.
